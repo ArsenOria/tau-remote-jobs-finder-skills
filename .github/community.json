@@ -1,0 +1,106 @@
+{
+  "project": "Tau - Remote Jobs Finder Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Remote Job Search Links builds LinkedIn Remote searches and verified country browse links for Remotive and Working Nomads.",
+    "Remote Eligibility Check identifies supported location restrictions, schedule wording and in-person requirements with posting evidence.",
+    "Includes reproducible examples, live Claude Code runs, unit tests, eval fixtures, a repository validator and a branded preview."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Tau",
+      "url": "https://get-tau.com",
+      "role": "Tau mark and product workflow, LinkedIn automation and account restriction disclosure."
+    },
+    {
+      "name": "Tau pricing",
+      "url": "https://get-tau.com/pricing",
+      "role": "Prices, daily application limits, trial and Autopilot availability. Checked 2026-12-08."
+    },
+    {
+      "name": "LinkedIn Help: Find remote jobs",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a508610",
+      "role": "Remote filter and location selection in job search."
+    },
+    {
+      "name": "LinkedIn remote job search",
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst&location=Germany&f_WT=2",
+      "role": "Observed LinkedIn browser URL with the Remote filter and a country location."
+    },
+    {
+      "name": "LinkedIn Help: Boolean search",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a524335",
+      "role": "LinkedIn search keyword and operator syntax."
+    },
+    {
+      "name": "LinkedIn User Agreement",
+      "url": "https://www.linkedin.com/legal/user-agreement",
+      "role": "Platform rules about automated activity."
+    },
+    {
+      "name": "Remotive filters",
+      "url": "https://support.remotive.com/en/article/how-to-use-filters-9vh8i1/",
+      "role": "Remote hiring location filters."
+    },
+    {
+      "name": "Remotive US remote jobs",
+      "url": "https://remotive.com/remote-jobs/l-usa",
+      "role": "Verified United States location browse page."
+    },
+    {
+      "name": "Remotive Canada remote jobs",
+      "url": "https://remotive.com/remote-jobs/l-canada",
+      "role": "Verified Canada location browse page."
+    },
+    {
+      "name": "Remotive UK remote jobs",
+      "url": "https://remotive.com/remote-jobs/l-uk",
+      "role": "Verified United Kingdom location browse page."
+    },
+    {
+      "name": "Working Nomads locations",
+      "url": "https://www.workingnomads.com/remote-jobs-by-location",
+      "role": "Public directory for the three Verified Working Nomads country pages."
+    },
+    {
+      "name": "Working Nomads USA",
+      "url": "https://www.workingnomads.com/remote-usa-jobs",
+      "role": "Verified United States location browse page."
+    },
+    {
+      "name": "Working Nomads Canada",
+      "url": "https://www.workingnomads.com/remote-canada-jobs",
+      "role": "Verified Canada location browse page."
+    },
+    {
+      "name": "Working Nomads UK",
+      "url": "https://www.workingnomads.com/remote-uk-jobs",
+      "role": "Verified United Kingdom location browse page."
+    },
+    {
+      "name": "Working Nomads FAQ",
+      "url": "https://www.workingnomads.com/faq",
+      "role": "Examples of location and time-zone restrictions across remote job postings."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Claude Code marketplace installation."
+    },
+    {
+      "name": "Simple Icons",
+      "url": "https://simpleicons.org",
+      "role": "CC0 logo data. Employer trademarks are used as illustrations."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "team@get-tau.com"
+  },
+  "python_unittest": true
+}

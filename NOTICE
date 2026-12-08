@@ -1,0 +1,23 @@
+# Notice for Tau - Remote Jobs Finder Claude Skills
+
+The [LICENSE](LICENSE) covers the project files to which its license applies. Third-party services, marks and linked materials are not relicensed by this repository. Respect the rights and terms that accompany them.
+
+## Sources and attribution
+
+- [Tau](https://get-tau.com) — Tau mark and product workflow, LinkedIn automation and account restriction disclosure.
+- [Tau pricing](https://get-tau.com/pricing) — Prices, daily application limits, trial and Autopilot availability. Checked 2026-12-08.
+- [LinkedIn Help: Find remote jobs](https://www.linkedin.com/help/linkedin/answer/a508610) — Remote filter and location selection in job search.
+- [LinkedIn remote job search](https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst&location=Germany&f_WT=2) — Observed LinkedIn browser URL with the Remote filter and a country location.
+- [LinkedIn Help: Boolean search](https://www.linkedin.com/help/linkedin/answer/a524335) — LinkedIn search keyword and operator syntax.
+- [LinkedIn User Agreement](https://www.linkedin.com/legal/user-agreement) — Platform rules about automated activity.
+- [Remotive filters](https://support.remotive.com/en/article/how-to-use-filters-9vh8i1/) — Remote hiring location filters.
+- [Remotive US remote jobs](https://remotive.com/remote-jobs/l-usa) — Verified United States location browse page.
+- [Remotive Canada remote jobs](https://remotive.com/remote-jobs/l-canada) — Verified Canada location browse page.
+- [Remotive UK remote jobs](https://remotive.com/remote-jobs/l-uk) — Verified United Kingdom location browse page.
+- [Working Nomads locations](https://www.workingnomads.com/remote-jobs-by-location) — Public directory for the three Verified Working Nomads country pages.
+- [Working Nomads USA](https://www.workingnomads.com/remote-usa-jobs) — Verified United States location browse page.
+- [Working Nomads Canada](https://www.workingnomads.com/remote-canada-jobs) — Verified Canada location browse page.
+- [Working Nomads UK](https://www.workingnomads.com/remote-uk-jobs) — Verified United Kingdom location browse page.
+- [Working Nomads FAQ](https://www.workingnomads.com/faq) — Examples of location and time-zone restrictions across remote job postings.
+- [Claude Code plugin marketplaces](https://code.claude.com/docs/en/plugins/create-marketplace) — Claude Code marketplace installation.
+- [Simple Icons](https://simpleicons.org) — CC0 logo data. Employer trademarks are used as illustrations.

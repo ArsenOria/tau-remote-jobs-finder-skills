@@ -1,0 +1,7 @@
+{
+  "script": "skills/remote-job-search-links/scripts/build_remote_search.py",
+  "args": [
+    "brief.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,8 @@
+{
+  "script": "skills/remote-eligibility-check/scripts/check_remote.py",
+  "args": [
+    "posting.md",
+    "candidate.json"
+  ],
+  "expected": "expected.md"
+}

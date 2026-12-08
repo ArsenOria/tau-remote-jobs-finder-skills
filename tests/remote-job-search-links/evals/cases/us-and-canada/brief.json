@@ -1,0 +1,7 @@
+{
+  "roles": ["Data Analyst", "Product Analyst"],
+  "required": ["SQL"],
+  "excluded": ["Senior"],
+  "work_regions": ["United States", "Canada"],
+  "working_hours": ["Can overlap Eastern hours until 14:00 ET"]
+}

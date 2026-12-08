@@ -1,0 +1,1 @@
+Use the remote-job-search-links skill with the file remote-brief.json in the current folder. Run the skill's bundled Python script once and return its complete Markdown report verbatim. Return the report directly, without a code fence or introduction.

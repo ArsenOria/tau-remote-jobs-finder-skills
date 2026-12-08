@@ -1,0 +1,143 @@
+{
+  "brand": "Tau",
+  "brand_url": "https://get-tau.com",
+  "keyword": "Remote Jobs Finder",
+  "title": "Tau - Remote Jobs Finder Claude Skills",
+  "intro": "Build remote job searches for places you can work and check the fine print before applying with open-source Claude skills from",
+  "accent": "6d5dfb",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "Remote job search comparison: Claude skills generate search links and quote hiring restrictions; a fictional Tau Pro example shows LinkedIn Easy Apply matches and approval.",
+  "connected": true,
+  "connection_url": "https://get-tau.com/pricing",
+  "capabilities": [
+    [
+      "Build remote job search bookmarks by role and work location",
+      true,
+      true
+    ],
+    [
+      "Quote location, timezone and in-office conditions from a posting",
+      true,
+      true
+    ],
+    [
+      "Find matching LinkedIn Easy Apply jobs from your resume",
+      false,
+      true
+    ],
+    [
+      "Submit approved Easy Apply applications from your LinkedIn account",
+      false,
+      true
+    ],
+    [
+      "Use optional Autopilot within plan limits (Pro and Max)",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the skills to find remote listings and check where an employer can hire. Tau separately finds matching LinkedIn Easy Apply jobs and can submit applications from your account.",
+  "manual": "Search every role and work location on each board. Read the posting for hiring geography, working hours and any in-person requirement.",
+  "subscription": "Starter is $49/month with approval per job and up to 5 applications/day (100/month). Pro is $99/month with up to 10/day (300/month), optional Autopilot and optional tailored resumes. Max is $199/month with up to 15/day and hiring-manager messages. The 5-day free trial requires a card and allows up to 5 applications/day.",
+  "connection": "The skills run on files you supply. There is no API or MCP connection with Tau, which connects separately to your LinkedIn account.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "tau-remote-jobs-finder",
+    "plugin": "tau-remote-jobs-finder",
+    "version": "0.1.0",
+    "author": "Tau (Oria One Inc.)",
+    "description": "Build country-specific remote job searches and check posting location and timezone rules.",
+    "github_repo": "ArsenOria/tau-remote-jobs-finder-skills",
+    "published": true
+  },
+  "overview": "A remote tag says where the work happens. The posting can still restrict where the employer hires, which hours you must work or how often you come into an office. Use the two skills together to search by work location and inspect those requirements before applying.\n\n- [Remote Job Search Links](skills/remote-job-search-links/SKILL.md) builds LinkedIn Remote searches from your titles, keywords and work locations, plus country browse links on two remote-only boards for supported countries.\n- [Remote Eligibility Check](skills/remote-eligibility-check/SKILL.md) compares your stated location with supported hiring rules and quotes evidence about location, hours and in-person work.",
+  "quick_start_heading": "Build and inspect remote job search links",
+  "quick_start": "Run both scripts from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/remote-job-search-links/scripts/build_remote_search.py examples/remote-brief.json\npython3 skills/remote-eligibility-check/scripts/check_remote.py examples/remote-posting.md examples/candidate-location.json\n```\n\nThe [search report](examples/remote-search-links.md) has two location rows, United States and Canada. The [eligibility report](examples/remote-eligibility.md) classifies the posting as `Country or region restricted` and finds a location match for Ontario, Canada, plus an Eastern Time overlap requirement to confirm.",
+  "installed_audit": "Copy [the sample brief](examples/remote-brief.json), [posting](examples/remote-posting.md) and [candidate location](examples/candidate-location.json) into a working directory, then open Claude Code there.\n\n> Use the remote-job-search-links skill with remote-brief.json. Return the Markdown report.\n\n> Use the remote-eligibility-check skill with remote-posting.md and candidate-location.json. Return the Markdown report.\n\nCompare the results with the [saved examples and live runs](examples/README.md).",
+  "install_extracted": "Download or clone this repository. Add the directory containing `.claude-plugin/marketplace.json` as a local marketplace using its absolute path. Install the plugin to add both skills.",
+  "install_github": "Enter these commands in Claude Code to install both remote job search skills from the GitHub marketplace.",
+  "install_package": "For a client that accepts individual skills as ZIP files, zip the desired folder under `skills/` with the repository's LICENSE and NOTICE. Keep each script and its references with its SKILL.md. The scripts need Python 3.9 or newer.",
+  "install_update": "Pull the latest copy if installed from a local checkout, refresh the marketplace and rerun the quick start.",
+  "skills": [
+    {
+      "path": "skills/remote-job-search-links/SKILL.md",
+      "name": "Remote Job Search Links",
+      "ask": "Find remote analyst jobs in the United States and Canada with SQL, excluding senior roles.",
+      "output": "Remote search and country browse links with a working-hours reminder."
+    },
+    {
+      "path": "skills/remote-eligibility-check/SKILL.md",
+      "name": "Remote Eligibility Check",
+      "ask": "Can I work from Ontario based on this remote job posting?",
+      "output": "Location classification, comparison and quoted requirements for schedule and authorization."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Find remote searches",
+      "report": "Search brief JSON with roles, work locations and optional search terms",
+      "example": "examples/remote-brief.json"
+    },
+    {
+      "task": "Review a posting",
+      "report": "Posting excerpt containing location and hours",
+      "example": "examples/remote-posting.md"
+    },
+    {
+      "task": "Compare your work location",
+      "report": "Candidate location JSON with country and optional region and working hours",
+      "example": "examples/candidate-location.json"
+    }
+  ],
+  "export_note": "Paste the posting text and supply only the work location and schedule details needed for comparison. No platform export is required.",
+  "csv_workflow": "Use the local JSON brief and posting excerpt to open remote job searches and review individual descriptions. Both skills work offline and require no Tau account.",
+  "connector_workflow": "A Tau plan can find matching Easy Apply jobs on LinkedIn and submit approved applications from your account. On Pro and Max you can turn on Autopilot and set the minimum match threshold. These skills stay available as a separate review of postings and broader board searches.",
+  "connect_steps": "1. Choose a [Tau plan](https://get-tau.com/pricing) and connect your LinkedIn account in Tau.\n2. Enter your target jobs and work locations separately in Tau.\n3. Review matching Easy Apply jobs and approve applications, or configure Autopilot on an eligible plan.\n\nSee [the connection guide](connector/README.md) for what runs locally and what Tau handles separately.",
+  "trust": "The scripts read supplied files and print results without contacting job boards, sending messages or submitting applications. Generated links open only when you click them. **LinkedIn disallows software that automates site activity. Using Tau involves automation and carries a risk that LinkedIn may restrict your account.** The preview uses fictional jobs, scores and applications. Real employers are shown as illustrations and are not Tau customers.",
+  "limits": "LinkedIn's Remote selection uses the browser parameter `f_WT=2`, which can change or be dropped on a guest redirect. Check the filter after opening the link. Remotive and Working Nomads country browse pages cover the United States, Canada and the United Kingdom in this release. Refine roles and keywords yourself on those pages. Timezone notes guide review and do not filter board results. The eligibility check uses common English job-posting patterns and does not determine legal work authorization or calculate time overlap.",
+  "faq": [
+    {
+      "question": "How do I use a remote jobs finder for the country where I live?",
+      "answer": "Enter places where you can work and the roles you want in the search brief. Open one row per location and verify any employer-specific condition in the posting."
+    },
+    {
+      "question": "Which LinkedIn job search filter finds remote jobs?",
+      "answer": "Choose Remote in LinkedIn's search filters. The generated link sets that filter and your work location. Confirm the active filter after opening it."
+    },
+    {
+      "question": "Where can I find legitimate remote job listings?",
+      "answer": "Start with known job boards, check the listing against the employer's careers site, and review the hiring region. The LinkedIn guide [Find remote jobs on LinkedIn](https://www.linkedin.com/help/linkedin/answer/a508610) links to resources for recognizing and reporting scams."
+    },
+    {
+      "question": "Does a remote job let me work from anywhere?",
+      "answer": "Read the posting for hiring countries, state or province restrictions and hours. If the language is unclear, confirm eligibility with the employer before relying on the remote label."
+    },
+    {
+      "question": "Can Tau apply to remote jobs on LinkedIn?",
+      "answer": "Tau finds matching LinkedIn Easy Apply jobs and can submit them from your account after approval. Optional Autopilot is available on Pro and Max. LinkedIn disallows site automation, so using Tau may lead to account restrictions."
+    }
+  ],
+  "sponsor": "Tau maintains these MIT-licensed skills. You can support the project by starring it or reporting changes to a job board's filters with a reproducible example.",
+  "contributing": "Report stale board links or a missing posting pattern with synthetic data. Run the tests and include the actual output with a short expected result. See the [connection guide](connector/README.md) for scope.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Tau LinkedIn Job Search Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-job-search-skills",
+      "why": "Build more detailed LinkedIn search filters and revisit applications."
+    },
+    {
+      "name": "Tau Job Research Skills",
+      "url": "https://github.com/ArsenOria/tau-job-research-skills",
+      "why": "Turn your search brief into job research and a shortlist."
+    },
+    {
+      "name": "Tau Job Search Websites Skills",
+      "url": "https://github.com/ArsenOria/tau-job-search-websites-skills",
+      "why": "Choose job boards for your role and location."
+    }
+  ]
+}

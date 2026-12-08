@@ -1,0 +1,95 @@
+{
+  "id": "skill-comparison",
+  "title": "Remote Jobs Finder Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Find remote analyst jobs in the US and Canada. Can I work this role from Ontario?",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "remote-job-search-links"
+    },
+    {
+      "type": "links",
+      "items": [
+        [
+          "United States",
+          "linkedin.com · Remote"
+        ],
+        [
+          "Canada",
+          "linkedin.com · Remote"
+        ]
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "remote-eligibility-check"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Ontario, Canada",
+          "right": "Location match",
+          "kind": "good"
+        },
+        {
+          "text": "Eastern Time overlap",
+          "right": "Confirm hours",
+          "kind": "warn"
+        }
+      ]
+    }
+  ],
+  "left_footer": "You open the links and check each posting.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Pro",
+  "resume": "Example_Analyst_Resume.pdf",
+  "daily_limit": 10,
+  "jobs": [
+    {
+      "title": "Product Analyst",
+      "company": "Stripe",
+      "where": "United States · Remote",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Spotify",
+      "where": "Canada · Remote",
+      "score": 91,
+      "logo": "spotify"
+    },
+    {
+      "title": "Operations Analyst",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 88,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_footer": "Applications go out from your own LinkedIn account.",
+  "evidence": "Search and eligibility evidence is shown in examples/remote-search-links.md and examples/remote-eligibility.md. Tau workflows and Pro daily limit verified on get-tau.com and get-tau.com/pricing, 2026-12-08. Jobs and scores are fictional. Employer logos are illustrations.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Remote Jobs Finder Claude Skills",
+    "sub": "Build remote job searches and check where you can work.",
+    "chips": [
+      "remote-job-search-links",
+      "remote-eligibility-check"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

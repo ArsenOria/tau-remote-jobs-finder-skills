@@ -1,0 +1,1 @@
+Use the remote-eligibility-check skill with the files remote-posting.md and candidate-location.json in the current folder. Run the skill's bundled Python script once and return its complete Markdown report verbatim. Return the report directly, without a code fence or introduction.
